@@ -1,0 +1,25 @@
+{
+  "n_products": 63,
+  "n_train": 50,
+  "n_test": 13,
+  "random_forest_held_out": {
+    "MAE": 6.77,
+    "MSE": 82.47,
+    "RMSE": 9.08,
+    "R2": 0.8294
+  },
+  "linear_regression_held_out": {
+    "MAE": 1.66,
+    "MSE": 4.25,
+    "RMSE": 2.06,
+    "R2": 0.9912
+  },
+  "random_forest_in_sample": {
+    "MAE": 4.25,
+    "MSE": 56.12,
+    "RMSE": 7.49,
+    "R2": 0.9723
+  },
+  "random_forest_5fold_cv_r2_mean": 0.8121,
+  "linear_regression_5fold_cv_r2_mean": 0.9048
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.vscode/
+.ipynb_checkpoints/
+# trained model is regenerated with `python train.py`
+models/*.joblib
+models/*.pkl

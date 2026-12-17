@@ -1,0 +1,64 @@
+PRODUCT ID,PRODUCT NAME,CLOSING STOCK,QUANTITY SOLD,Predicted Reorder Point,Validation Required,Human Approved (simulated),Final Status
+1019,1960 Rootz,992,13,4.96,False,False,Adopted into inventory software
+52,4th Street Red wine,993,17,4.96,False,False,Adopted into inventory software
+795,4th Street Rose wine,995,4,2.29,False,False,Adopted into inventory software
+53,4th Street White wine,981,31,15.15,False,False,Adopted into inventory software
+1346,Airfreshner,1000,54,17.59,False,False,Adopted into inventory software
+31,Andre Rose,937,161,43.69,False,False,Adopted into inventory software
+39,Asconi Agor redwine ,966,68,20.6,False,False,Adopted into inventory software
+1088,B and B,998,28,9.7,False,False,Adopted into inventory software
+1072,Bacchus,1000,98,30.37,False,False,Adopted into inventory software
+61,Bacchus Tonic wine,987,160,43.69,False,False,Adopted into inventory software
+959,Balleys,997,118,32.97,False,False,Adopted into inventory software
+58,Bama Spanish red wine,994,154,46.12,False,False,Adopted into inventory software
+974,Baron De Rubi,992,112,32.97,False,False,Adopted into inventory software
+773,Baron De Valls,991,626,200.69,False,True,Adopted into inventory software
+1035,Baron Richman Wine,998,838,216.47,False,True,Adopted into inventory software
+54,Baron Romero red wine,961,746,211.51,False,True,Adopted into inventory software
+347,Bartez red wine,990,317,92.02,False,True,Adopted into inventory software
+256,Butter Short Bread cake,75,100,30.21,False,False,Adopted into inventory software
+667,McVities Hobnobs,83,177,52.35,False,False,Adopted into inventory software
+897,Milk chocolate digestives ,89,111,31.03,False,False,Adopted into inventory software
+33,Pringles,97,48,14.1,False,False,Adopted into inventory software
+244,Soda Busicuit,54,73,19.01,False,False,Adopted into inventory software
+567,Cream Crackers,45,137,42.95,False,False,Adopted into inventory software
+2234,Fabb Busicuit,78,225,69.69,False,False,Adopted into inventory software
+776,Short Cake,98,98,29.44,False,False,Adopted into inventory software
+9098,Ginger Biscuit,54,45,14.81,False,False,Adopted into inventory software
+654,Cookies,57,78,22.53,False,False,Adopted into inventory software
+456,Norris,54,98,29.44,False,False,Adopted into inventory software
+287,Cabin Biscuit,89,8,2.39,False,False,Adopted into inventory software
+678,Digestive,102,16,4.85,False,False,Adopted into inventory software
+576,Oreo ,87,2,2.15,False,False,Adopted into inventory software
+673,Pure Heaven,200,82,23.14,False,False,Adopted into inventory software
+453,Eva,300,40,32.06,False,False,Adopted into inventory software
+357,Martinellis,50,155,45.96,False,False,Adopted into inventory software
+9897,J & W,200,43,15.38,False,False,Adopted into inventory software
+686,Valeta,100,70,19.93,False,False,Adopted into inventory software
+445,Chamdor,100,129,41.17,False,False,Adopted into inventory software
+1123,Mausa,89,171,42.77,False,False,Adopted into inventory software
+98,Don Simon,79,247,75.01,False,False,Adopted into inventory software
+654,St. Lauren Red,99,267,76.68,False,False,Adopted into inventory software
+2234,Pierre Chavin Zero,100,150,45.99,False,False,Adopted into inventory software
+234,Casa Dorado,159,103,30.95,False,False,Adopted into inventory software
+245,Blue Nun Silver,135,95,28.74,False,False,Adopted into inventory software
+754,Blue Heaven,189,72,16.06,False,False,Adopted into inventory software
+3642,Eisberg,87,172,48.9,False,False,Adopted into inventory software
+1256,St. Lauren Gold,97,138,42.87,False,False,Adopted into inventory software
+4542,Fruitina,123,189,54.06,False,False,Adopted into inventory software
+211,Grapico,300,109,26.15,False,False,Adopted into inventory software
+145,Africana,250,100,30.45,False,False,Adopted into inventory software
+543,Hi-5,250,164,27.35,False,False,Adopted into inventory software
+111,Natu Wine,300,72,16.06,False,False,Adopted into inventory software
+543,Baileys,98,102,30.95,False,False,Adopted into inventory software
+432,Milo,345,315,89.08,False,True,Adopted into inventory software
+765,Peak Milk,231,40,73.94,False,False,Adopted into inventory software
+865,Ovaltine,126,114,30.4,False,False,Adopted into inventory software
+543,Loya Milk,432,98,29.02,False,False,Adopted into inventory software
+3456,Bournvita,143,97,24.15,False,False,Adopted into inventory software
+454,Nescafe Classic,87,93,28.49,False,False,Adopted into inventory software
+333,Kremela Milk,56,98,29.02,False,False,Adopted into inventory software
+443,Cowbell Chocolate,32,108,29.9,False,False,Adopted into inventory software
+766,Cowbell Milk,987,53,18.61,False,False,Adopted into inventory software
+987,Lipton,543,97,24.15,False,False,Adopted into inventory software
+345,123 Milk,533,170,22.88,False,False,Adopted into inventory software
